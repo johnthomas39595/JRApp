@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Jesus Redeems Ministries",
+    "slug": "JRMApp",
+  
+    "version": "2.0.1004",
+    "orientation": "default",
+    "owner": "ragumani",
+    "icon": "./assets/jrm-app.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/jrm-app.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/30970aab-1322-41ab-8126-2f842dbf72d9"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jesusredeems.jrmapp",
+      "buildNumber": "2.0.1004",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.jesusredeems.jrmapp",
+      "versionCode": 201004,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/jrm-app-adaptive.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAQnNQU2rptUwtp5OS9fxoLcQoCGUrNil8"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "30970aab-1322-41ab-8126-2f842dbf72d9"
+      }
+    }
+  }
+}
